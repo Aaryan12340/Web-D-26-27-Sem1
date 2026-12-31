@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+ul{
+    background-color: black;
+}
+ul li{
+    display: inline-block;
+    color: white;
+    padding: 15px;
+}

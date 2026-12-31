@@ -1,0 +1,13 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+div{
+    background-color: rgb(67, 67, 155);
+    margin:15px;
+}
+span{
+    background-color: rgb(20, 151, 107);
+    margin-left: 15px;
+}
